@@ -1,3 +1,9 @@
+<p align="center">
+<img width="400" height="400" alt="Formal Slate Blue Suit Portrait" src="https://github.com/user-attachments/assets/ebaf0ac8-77f6-4f44-892a-6df2937cb601" />
+       
+</p>
+
+
 # Hi, I'm Md Obydul Hossain 👋
 
 
@@ -14,7 +20,7 @@ My research interests include low-resource language processing, speech technolog
 - 💡 Building intelligent applications and solving real-world problems
 - 📚 Continuously learning and improving my engineering skills
 
-  <img width="6912" height="2752" alt="gitprofile" src="https://github.com/user-attachments/assets/f9ebc20b-7132-4cfb-a870-124ca1356b5d" />
+
 
 ---
 
